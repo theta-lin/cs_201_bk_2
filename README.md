@@ -2,6 +2,8 @@
 
 This project is a 3D renderer built from scratch in Java. It renders a procedural "planet" using ray marching with Signed Distance Functions (SDFs). The planet's complex and natural-looking terrain is generated using multiple layers of Fractional Brownian Motion (fBm) noise.
 
+[Presentation Slides](slides.pdf)
+
 # Final Render
 
 <p align="center">
